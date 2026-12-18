@@ -1,0 +1,18 @@
+{
+	"OutputFiles": [
+		"Module.EasyGASActions.cpp.obj",
+		"EasyGASActions.cpp.obj",
+		"AbilityActionOverride.cpp.obj",
+		"DG_AbilityTask_Tick.cpp.obj",
+		"DG_AbilityOverrideGEComponent.cpp.obj",
+		"DG_BlockInputGEComponent.cpp.obj",
+		"DG_GameplayEffectZoneComponent.cpp.obj",
+		"AbilityActionSettings.cpp.obj",
+		"DG_AbilitiesRequestComponent.cpp.obj",
+		"DG_AbilityInputFunctionLibrary.cpp.obj",
+		"DG_AbilityInputInterface.cpp.obj",
+		"DG_InteractableComponent.cpp.obj",
+		"DG_InteractableTargetInterface.cpp.obj",
+		"DG_InteractionScannerComponent.cpp.obj"
+	]
+}
