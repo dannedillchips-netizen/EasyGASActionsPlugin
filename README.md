@@ -1,4 +1,4 @@
-Easy GAS Actions
+# Easy GAS Actions
 
 Easy GAS Actions is a modular Unreal Engine 5.7 plugin built on top of the Gameplay Ability System (GAS) and Enhanced Input. It streamlines tag-driven ability input routing, input buffering, priority-based ability overrides, selective input blocking, GameplayEffect trigger zones, and multi-action interaction scanning—with full Multiplayer & Replication support out of the box.
 
